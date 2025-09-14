@@ -84,4 +84,4 @@ Displays both the color name and chemical hint directly on the video feed.
 
 ##  License
 **This project is released under the MIT License**
- – free to use and modify.
+
