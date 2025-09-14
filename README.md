@@ -82,8 +82,6 @@ Displays both the color name and chemical hint directly on the video feed.
 ## Author
 **Niveditha Venkatesh**
 
-**Prompt Engineer & Developer passionate about computer vision and real-time analytics.**
-
 ##  License
 **This project is released under the MIT License**
  – free to use and modify.
